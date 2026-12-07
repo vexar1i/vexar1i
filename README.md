@@ -9,7 +9,7 @@ I started learning Python at age 12 and have built on my technical foundation th
 | Area / Technology | Proficiency |
 |---|---|
 | Python | Advanced |
-| C++ | Intermediate to Advanced |
+| C# | Intermediate to Advanced |
 | SQL & Relational Databases | Intermediate |
 | C | Basic |
 | Java | Basic |
