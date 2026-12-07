@@ -1,12 +1,12 @@
 # Hi, I'm Vexari!
 
-I'm a self-taught developer from Germany with a strong interest in software engineering, process automation, and cyber security.
+I'm a self-taught developer from Germany focusing on software engineering, process automation, and cyber security.
 
-I started learning Python at age 12 and have since built on my programming skills through personal projects and school coursework -working toward my *Abitur* in 2027 with a focus on information technology.
+I started learning Python at age 12 and have built on my technical foundation through independent projects and school coursework—working toward my *Abitur* in 2027 at a technical gymnasium (*Gewerbeschule Bühl*) with a specialization in information technology.
 
 ## Technical Skills
 
-| Technology | Level |
+| Area / Technology | Proficiency |
 |---|---|
 | Python | Advanced |
 | C++ | Intermediate to Advanced |
@@ -16,24 +16,31 @@ I started learning Python at age 12 and have since built on my programming skill
 
 ## Featured Projects
 
-### Discord Community Management Bot
-A modular Python bot I built and maintain to run and automate an international online community (around 60–70 members, officially validated in April 2026).
+### [`Discordbot`](https://github.com/vexar1i/Discordbot)
+A modular Python Discord bot built and maintained to support day-to-day operations and automation for an international online community (around 60–70 members, officially validated in April 2026).
 
-- Automating administrative workflows and tasks
-- Managing users, roles, and permissions
-- Structuring code with a modular architecture
-- Ongoing feature updates and maintenance
+- Automating administrative workflows and routine tasks
+- Managing users, roles, and access permissions
+- Structuring features cleanly with a modular codebase
+- Ongoing maintenance and feature expansion
 
-### Rocket-GFS
-A Python-based school project inspired by ZKM Rocket.
+### [`Rocket-GFS`](https://github.com/vexar1i/Rocket-GFS)
+A Python-based school project (*GFS*) inspired by ZKM Rocket, focused on applying programming concepts to an interactive technical showcase.
 
-## Areas of Interest
+### [`Proto`](https://github.com/vexar1i/Proto)
+A custom LED controller project designed to drive dynamic lighting patterns and expressions for a wearable display setup.
 
-- Software Engineering & Automation
-- Cyber Security
-- Relational Databases & Data
-- IT Infrastructure
+- Controlling and animating LED matrices/strips
+- Handling interactive state and lighting modes
+- Combining hardware control logic with clean code structure
 
-## Currently Learning
+## Core Interests
 
-Actively expanding my practical skills in software development, databases, and IT security through hands-on projects.
+- Software Engineering & Process Automation
+- Cyber Security & Access Control
+- Relational Databases & Data Handling
+- IT Infrastructure & Systems
+
+## Currently Focused On
+
+Expanding hands-on experience in software architecture, database-backed applications, and practical IT security while preparing for dual-study programs (*Duales Studium*) in Business Information Systems (*Wirtschaftsinformatik*), Computer Science, or Cyber Security in 2027.
